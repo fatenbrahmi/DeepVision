@@ -1,6 +1,9 @@
 # DeepVision - Projet de Détection d'Objets avec IA
 
 ![Home Page Screenshot](./data/images/result.png)  
+
+
+
 ## 📌 Description
 DeepVision est un projet basé sur l'**intelligence artificielle** et la **vision par ordinateur**.  
 Il permet de détecter et reconnaître des objets dans des images ou des vidéos en temps réel en utilisant des modèles de **Deep Learning**.  
